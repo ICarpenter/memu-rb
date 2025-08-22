@@ -1,0 +1,95 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/.bundle/
+/vendor/bundle
+
+# documentation cache and generated files
+/.yardoc/
+/_yardoc/
+/doc/
+/rdoc/
+
+# environment normalisation files
+/.env
+/.env.local
+/.env.*.local
+
+# ignore simplecov files
+/coverage/
+
+# ignore byebug files
+/byebug/
+
+# ignore rspec status
+.rspec_status
+
+# ignore bundler config
+/.bundle
+
+# ignore installed binary gems
+/vendor/bundle
+
+# ignore all logfiles and tempfiles
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+
+# ignore pidfiles
+/tmp/pids/*
+!/tmp/pids/
+!/tmp/pids/.keep
+
+# ignore coverage directory used by tools like istanbul
+/coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Grunt intermediate storage (https://gruntjs.com/creating-plugins#storing-task-files)
+.grunt
+
+# Bower dependency directory (https://bower.io/)
+bower_components
+
+# node_modules
+node_modules/
+
+# RubyGems
+*.gem
+
+# RVM
+/.ruby-version
+/.ruby-gemset
+
+# rbenv
+/.ruby-version
+
+# bundler
+/.bundle/
+/vendor/bundle
+
+# dotenv
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db 
